@@ -1618,3 +1618,71 @@ dialog .pill {
     letter-spacing: -0.02em;
     line-height: 1.25;
 }
+
+
+/* =====================================
+   Sponsor logos
+===================================== */
+
+.sponsor-logos {
+    gap: 35px;
+}
+
+.sponsor-logos a {
+    min-width: 0;
+    flex-shrink: 1;
+}
+
+.sponsor-logos img {
+    width: 150px;
+    max-width: 100%;
+    height: 65px;
+    object-fit: contain;
+}
+
+/* =====================================
+   Venue disclaimer
+===================================== */
+
+.venue-disclaimer {
+    max-width: 900px;
+    margin: 48px auto 0;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.7;
+    color: #a9a9a9;
+    text-align: left;
+}
+
+/* =====================================
+   Mobile / Tablet
+===================================== */
+
+@media (max-width: 1023px) {
+    .sponsor-logos {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .sponsor-logos a {
+        flex: 0 0 calc((100% - 32px) / 3);
+    }
+
+    .sponsor-logos a img {
+        width: 125px;
+        max-width: 100%;
+        height: 34px;
+    }
+
+    .sponsor-logos .funs-logo {
+        width: 50px;
+        height: 48px;
+    }
+
+    .venue-disclaimer {
+        max-width: 660px;
+        margin-top: 30px;
+        font-size: 12px;
+        line-height: 1.7;
+    }
+}
